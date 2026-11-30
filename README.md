@@ -40,11 +40,11 @@ Infrastructure & automation engineer, more than a decade in. Mostly Kubernetes p
 <!-- ACTIVITY:START -->
 ### 🔀 Recent Pull Requests
 
+- [chore(deps): bump all dependencies and move to node 26](https://github.com/shini4i/argo-watcher/pull/641) · `shini4i/argo-watcher` · 2026-11-30
+- [fix: clarify app not found reason and bump vulnerable dependencies](https://github.com/shini4i/argo-watcher/pull/640) · `shini4i/argo-watcher` · 2026-11-30
 - [test(appset): use a channel to exercise the toYAML error branch](https://github.com/shini4i/argo-compare/pull/189) · `shini4i/argo-compare` · 2026-11-20
 - [ci(brave): merge update pull requests automatically](https://github.com/shini4i/nixpkgs/pull/41) · `shini4i/nixpkgs` · 2026-11-11
 - [feat(brave): support aarch64-linux and aarch64-darwin](https://github.com/shini4i/nixpkgs/pull/39) · `shini4i/nixpkgs` · 2026-11-09
-- [ci(brave): open a daily pull request for new stable releases](https://github.com/shini4i/nixpkgs/pull/38) · `shini4i/nixpkgs` · 2026-11-09
-- [feat(brave): add brave browser package](https://github.com/shini4i/nixpkgs/pull/37) · `shini4i/nixpkgs` · 2026-11-09
 
 ### 🐛 Recent Issues
 
