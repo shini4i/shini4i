@@ -40,11 +40,11 @@ Infrastructure & automation engineer, more than a decade in. Mostly Kubernetes p
 <!-- ACTIVITY:START -->
 ### 🔀 Recent Pull Requests
 
-- [chore(deps): bump all dependencies and move to node 26](https://github.com/shini4i/argo-watcher/pull/641) · `shini4i/argo-watcher` · 2026-11-30
-- [fix: clarify app not found reason and bump vulnerable dependencies](https://github.com/shini4i/argo-watcher/pull/640) · `shini4i/argo-watcher` · 2026-11-30
-- [test(appset): use a channel to exercise the toYAML error branch](https://github.com/shini4i/argo-compare/pull/189) · `shini4i/argo-compare` · 2026-11-20
-- [ci(brave): merge update pull requests automatically](https://github.com/shini4i/nixpkgs/pull/41) · `shini4i/nixpkgs` · 2026-11-11
-- [feat(brave): support aarch64-linux and aarch64-darwin](https://github.com/shini4i/nixpkgs/pull/39) · `shini4i/nixpkgs` · 2026-11-09
+- [fix(web): stop stale filters returning on back from a task](https://github.com/shini4i/argo-watcher/pull/643) · `shini4i/argo-watcher` · 2026-12-01
+- [bump openfortivpn-gui version to 0.5.0](https://github.com/shini4i/nixpkgs/pull/46) · `shini4i/nixpkgs` · 2026-12-01
+- [fix(deps): pin gotk4 back to a release that builds on Debian 13](https://github.com/shini4i/openfortivpn-gui/pull/42) · `shini4i/openfortivpn-gui` · 2026-12-01
+- [feat(openfortivpn-gui): build cgo code with clang](https://github.com/shini4i/nixpkgs/pull/45) · `shini4i/nixpkgs` · 2026-12-01
+- [fix(monitoring): stop listing stale apps in clients without auth panel](https://github.com/shini4i/argo-watcher/pull/642) · `shini4i/argo-watcher` · 2026-12-01
 
 ### 🐛 Recent Issues
 
