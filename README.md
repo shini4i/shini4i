@@ -40,19 +40,19 @@ Infrastructure & automation engineer, more than a decade in. Mostly Kubernetes p
 <!-- ACTIVITY:START -->
 ### 🔀 Recent Pull Requests
 
+- [feat: add pam_lid_block.so module for fingerprint-only services](https://github.com/shini4i/pam-lid-block/pull/3) · `shini4i/pam-lid-block` · 2026-12-07
 - [fix(web): stop stale filters returning on back from a task](https://github.com/shini4i/argo-watcher/pull/643) · `shini4i/argo-watcher` · 2026-12-01
 - [bump openfortivpn-gui version to 0.5.0](https://github.com/shini4i/nixpkgs/pull/46) · `shini4i/nixpkgs` · 2026-12-01
 - [fix(deps): pin gotk4 back to a release that builds on Debian 13](https://github.com/shini4i/openfortivpn-gui/pull/42) · `shini4i/openfortivpn-gui` · 2026-12-01
 - [feat(openfortivpn-gui): build cgo code with clang](https://github.com/shini4i/nixpkgs/pull/45) · `shini4i/nixpkgs` · 2026-12-01
-- [fix(monitoring): stop listing stale apps in clients without auth panel](https://github.com/shini4i/argo-watcher/pull/642) · `shini4i/argo-watcher` · 2026-12-01
 
 ### 🐛 Recent Issues
 
+- [Malformed REPO_CREDS_* variable fails the run without naming the variable](https://github.com/shini4i/argo-compare/issues/190) · `shini4i/argo-compare` · 2026-12-07
 - [Resumed rollout loses its baseline image hash and never fails on Degraded](https://github.com/shini4i/argo-watcher/issues/633) · `shini4i/argo-watcher` · 2026-10-28
 - [temporary outages are causing deployment to fail](https://github.com/shini4i/argo-watcher/issues/631) · `shini4i/argo-watcher` · 2026-10-28
 - [argo-watcher: migration hook Job cannot set DB_SSL_MODE, breaking installs against SSL-only Postgres](https://github.com/shini4i/charts/issues/54) · `shini4i/charts` · 2026-09-15
 - [Same-named charts from different registries share one extraction directory](https://github.com/shini4i/argo-compare/issues/185) · `shini4i/argo-compare` · 2026-09-10
-- [History date picker discards an in-progress selection when the parent re-renders](https://github.com/shini4i/argo-watcher/issues/593) · `shini4i/argo-watcher` · 2026-09-07
 <!-- ACTIVITY:END -->
 
 <sub>Stars & followers update live via shields.io · activity refreshes daily via GitHub Actions.</sub>
