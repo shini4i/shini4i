@@ -40,11 +40,11 @@ Infrastructure & automation engineer, more than a decade in. Mostly Kubernetes p
 <!-- ACTIVITY:START -->
 ### 🔀 Recent Pull Requests
 
+- [feat(metrics): expire series of idle applications](https://github.com/shini4i/argo-watcher/pull/645) · `shini4i/argo-watcher` · 2026-12-14
 - [feat(argo-watcher): scrape metrics from a dedicated port](https://github.com/shini4i/charts/pull/57) · `shini4i/charts` · 2026-12-08
 - [feat(server): serve metrics on a dedicated port](https://github.com/shini4i/argo-watcher/pull/644) · `shini4i/argo-watcher` · 2026-12-08
 - [fix(app): name the variable on invalid REPO_CREDS_* JSON, bump deps](https://github.com/shini4i/argo-compare/pull/191) · `shini4i/argo-compare` · 2026-12-07
 - [bump pam-lid-block version to 0.2.0](https://github.com/shini4i/nixpkgs/pull/48) · `shini4i/nixpkgs` · 2026-12-07
-- [feat: add pam_lid_block.so module for fingerprint-only services](https://github.com/shini4i/pam-lid-block/pull/3) · `shini4i/pam-lid-block` · 2026-12-07
 
 ### 🐛 Recent Issues
 
