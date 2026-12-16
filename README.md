@@ -40,19 +40,19 @@ Infrastructure & automation engineer, more than a decade in. Mostly Kubernetes p
 <!-- ACTIVITY:START -->
 ### 🔀 Recent Pull Requests
 
+- [fix(updater): stop repo cache growth and add a privileged cache purge](https://github.com/shini4i/argo-watcher/pull/646) · `shini4i/argo-watcher` · 2026-12-15
+- [fix(helm): log retried chart pulls as warnings, not bare errors](https://github.com/shini4i/argo-compare/pull/194) · `shini4i/argo-compare` · 2026-12-15
+- [bump argo-compare version to 0.11.0](https://github.com/shini4i/nixpkgs/pull/50) · `shini4i/nixpkgs` · 2026-12-15
+- [fix(compare): include rendered .yml manifests in the comparison](https://github.com/shini4i/argo-compare/pull/193) · `shini4i/argo-compare` · 2026-12-15
 - [feat(metrics): expire series of idle applications](https://github.com/shini4i/argo-watcher/pull/645) · `shini4i/argo-watcher` · 2026-12-14
-- [feat(argo-watcher): scrape metrics from a dedicated port](https://github.com/shini4i/charts/pull/57) · `shini4i/charts` · 2026-12-08
-- [feat(server): serve metrics on a dedicated port](https://github.com/shini4i/argo-watcher/pull/644) · `shini4i/argo-watcher` · 2026-12-08
-- [fix(app): name the variable on invalid REPO_CREDS_* JSON, bump deps](https://github.com/shini4i/argo-compare/pull/191) · `shini4i/argo-compare` · 2026-12-07
-- [bump pam-lid-block version to 0.2.0](https://github.com/shini4i/nixpkgs/pull/48) · `shini4i/nixpkgs` · 2026-12-07
 
 ### 🐛 Recent Issues
 
+- [Rendered Helm templates with a .yml extension are excluded from the comparison](https://github.com/shini4i/argo-compare/issues/192) · `shini4i/argo-compare` · 2026-12-15
 - [Malformed REPO_CREDS_* variable fails the run without naming the variable](https://github.com/shini4i/argo-compare/issues/190) · `shini4i/argo-compare` · 2026-12-07
 - [Resumed rollout loses its baseline image hash and never fails on Degraded](https://github.com/shini4i/argo-watcher/issues/633) · `shini4i/argo-watcher` · 2026-10-28
 - [temporary outages are causing deployment to fail](https://github.com/shini4i/argo-watcher/issues/631) · `shini4i/argo-watcher` · 2026-10-28
 - [argo-watcher: migration hook Job cannot set DB_SSL_MODE, breaking installs against SSL-only Postgres](https://github.com/shini4i/charts/issues/54) · `shini4i/charts` · 2026-09-15
-- [Same-named charts from different registries share one extraction directory](https://github.com/shini4i/argo-compare/issues/185) · `shini4i/argo-compare` · 2026-09-10
 <!-- ACTIVITY:END -->
 
 <sub>Stars & followers update live via shields.io · activity refreshes daily via GitHub Actions.</sub>
