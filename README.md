@@ -40,11 +40,11 @@ Infrastructure & automation engineer, more than a decade in. Mostly Kubernetes p
 <!-- ACTIVITY:START -->
 ### 🔀 Recent Pull Requests
 
-- [refactor(web): replace react-admin and react-router with tanstack router](https://github.com/shini4i/argo-watcher/pull/654) · `shini4i/argo-watcher` · 2026-12-16
-- [refactor(web): render task lists with tanstack query and a mui table](https://github.com/shini4i/argo-watcher/pull/652) · `shini4i/argo-watcher` · 2026-12-16
-- [refactor(web): own notifications, session hooks and stored preferences](https://github.com/shini4i/argo-watcher/pull/651) · `shini4i/argo-watcher` · 2026-12-16
-- [refactor(web): load overview, task page and tokens via tanstack query](https://github.com/shini4i/argo-watcher/pull/650) · `shini4i/argo-watcher` · 2026-12-16
-- [test(web): pin ui behaviour independently of react-admin](https://github.com/shini4i/argo-watcher/pull/649) · `shini4i/argo-watcher` · 2026-12-16
+- [fix(server): refuse application names Argo CD cannot hold](https://github.com/shini4i/argo-watcher/pull/664) · `shini4i/argo-watcher` · 2026-12-18
+- [docs: match the web UI design and lead with a client log](https://github.com/shini4i/argo-watcher/pull/663) · `shini4i/argo-watcher` · 2026-12-17
+- [feat(web): reserve colour for deployment status](https://github.com/shini4i/argo-watcher/pull/662) · `shini4i/argo-watcher` · 2026-12-17
+- [fix(config): make database, git and image settings match the docs](https://github.com/shini4i/argo-watcher/pull/661) · `shini4i/argo-watcher` · 2026-12-17
+- [fix(argocd): retry a terminal status write the database refused](https://github.com/shini4i/argo-watcher/pull/660) · `shini4i/argo-watcher` · 2026-12-17
 
 ### 🐛 Recent Issues
 
