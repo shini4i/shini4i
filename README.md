@@ -40,11 +40,11 @@ Infrastructure & automation engineer, more than a decade in. Mostly Kubernetes p
 <!-- ACTIVITY:START -->
 ### 🔀 Recent Pull Requests
 
+- [fix: close four bugs and remove duplicated and dead code](https://github.com/shini4i/argo-watcher/pull/666) · `shini4i/argo-watcher` · 2026-12-18
+- [fix(client): stop logging submissions as cURL commands](https://github.com/shini4i/argo-watcher/pull/665) · `shini4i/argo-watcher` · 2026-12-18
 - [fix(server): refuse application names Argo CD cannot hold](https://github.com/shini4i/argo-watcher/pull/664) · `shini4i/argo-watcher` · 2026-12-18
 - [docs: match the web UI design and lead with a client log](https://github.com/shini4i/argo-watcher/pull/663) · `shini4i/argo-watcher` · 2026-12-17
 - [feat(web): reserve colour for deployment status](https://github.com/shini4i/argo-watcher/pull/662) · `shini4i/argo-watcher` · 2026-12-17
-- [fix(config): make database, git and image settings match the docs](https://github.com/shini4i/argo-watcher/pull/661) · `shini4i/argo-watcher` · 2026-12-17
-- [fix(argocd): retry a terminal status write the database refused](https://github.com/shini4i/argo-watcher/pull/660) · `shini4i/argo-watcher` · 2026-12-17
 
 ### 🐛 Recent Issues
 
