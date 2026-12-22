@@ -40,11 +40,11 @@ Infrastructure & automation engineer, more than a decade in. Mostly Kubernetes p
 <!-- ACTIVITY:START -->
 ### 🔀 Recent Pull Requests
 
-- [fix(web): keep relative times and token status current](https://github.com/shini4i/argo-watcher/pull/668) · `shini4i/argo-watcher` · 2026-12-21
-- [fix(argocd): stop a zero batch size from spinning the batcher](https://github.com/shini4i/argo-watcher/pull/667) · `shini4i/argo-watcher` · 2026-12-21
-- [fix: close four bugs and remove duplicated and dead code](https://github.com/shini4i/argo-watcher/pull/666) · `shini4i/argo-watcher` · 2026-12-18
-- [fix(client): stop logging submissions as cURL commands](https://github.com/shini4i/argo-watcher/pull/665) · `shini4i/argo-watcher` · 2026-12-18
-- [fix(server): refuse application names Argo CD cannot hold](https://github.com/shini4i/argo-watcher/pull/664) · `shini4i/argo-watcher` · 2026-12-18
+- [fix(server): report unknown state truthfully](https://github.com/shini4i/argo-watcher/pull/673) · `shini4i/argo-watcher` · 2026-12-22
+- [fix(web): recover a refused session before signing out](https://github.com/shini4i/argo-watcher/pull/672) · `shini4i/argo-watcher` · 2026-12-22
+- [fix(updater): report write-back outcomes truthfully](https://github.com/shini4i/argo-watcher/pull/671) · `shini4i/argo-watcher` · 2026-12-22
+- [fix(argocd): keep rollouts alive through outages and restarts](https://github.com/shini4i/argo-watcher/pull/670) · `shini4i/argo-watcher` · 2026-12-22
+- [feat(repo-cache): show cache volume usage in the side panel](https://github.com/shini4i/argo-watcher/pull/669) · `shini4i/argo-watcher` · 2026-12-21
 
 ### 🐛 Recent Issues
 
