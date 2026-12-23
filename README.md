@@ -40,11 +40,11 @@ Infrastructure & automation engineer, more than a decade in. Mostly Kubernetes p
 <!-- ACTIVITY:START -->
 ### 🔀 Recent Pull Requests
 
+- [fix(deps): bump go toolchain to 1.27.5 and update flake](https://github.com/shini4i/openfortivpn-gui/pull/46) · `shini4i/openfortivpn-gui` · 2026-12-23
+- [fix(ui): accept YubiKey one-time passwords](https://github.com/shini4i/openfortivpn-gui/pull/45) · `shini4i/openfortivpn-gui` · 2026-12-23
+- [fix(web): name the history window and honour the timezone setting](https://github.com/shini4i/argo-watcher/pull/675) · `shini4i/argo-watcher` · 2026-12-22
+- [fix: keep polling after a cut-off reply, report redirected webhooks](https://github.com/shini4i/argo-watcher/pull/674) · `shini4i/argo-watcher` · 2026-12-22
 - [fix(server): report unknown state truthfully](https://github.com/shini4i/argo-watcher/pull/673) · `shini4i/argo-watcher` · 2026-12-22
-- [fix(web): recover a refused session before signing out](https://github.com/shini4i/argo-watcher/pull/672) · `shini4i/argo-watcher` · 2026-12-22
-- [fix(updater): report write-back outcomes truthfully](https://github.com/shini4i/argo-watcher/pull/671) · `shini4i/argo-watcher` · 2026-12-22
-- [fix(argocd): keep rollouts alive through outages and restarts](https://github.com/shini4i/argo-watcher/pull/670) · `shini4i/argo-watcher` · 2026-12-22
-- [feat(repo-cache): show cache volume usage in the side panel](https://github.com/shini4i/argo-watcher/pull/669) · `shini4i/argo-watcher` · 2026-12-21
 
 ### 🐛 Recent Issues
 
