@@ -40,11 +40,11 @@ Infrastructure & automation engineer, more than a decade in. Mostly Kubernetes p
 <!-- ACTIVITY:START -->
 ### 🔀 Recent Pull Requests
 
+- [bump openfortivpn-gui version to 0.5.1](https://github.com/shini4i/nixpkgs/pull/54) · `shini4i/nixpkgs` · 2026-12-27
+- [fix(vpn): match credential limits to what openfortivpn reads](https://github.com/shini4i/openfortivpn-gui/pull/50) · `shini4i/openfortivpn-gui` · 2026-12-27
+- [fix(ui): reject passwords openfortivpn cannot read in the dialog](https://github.com/shini4i/openfortivpn-gui/pull/49) · `shini4i/openfortivpn-gui` · 2026-12-27
+- [fix: keep the helper across upgrades and bound stdin credentials](https://github.com/shini4i/openfortivpn-gui/pull/48) · `shini4i/openfortivpn-gui` · 2026-12-27
 - [fix(deps): bump go toolchain to 1.27.5 and update flake](https://github.com/shini4i/openfortivpn-gui/pull/46) · `shini4i/openfortivpn-gui` · 2026-12-23
-- [fix(ui): accept YubiKey one-time passwords](https://github.com/shini4i/openfortivpn-gui/pull/45) · `shini4i/openfortivpn-gui` · 2026-12-23
-- [fix(web): name the history window and honour the timezone setting](https://github.com/shini4i/argo-watcher/pull/675) · `shini4i/argo-watcher` · 2026-12-22
-- [fix: keep polling after a cut-off reply, report redirected webhooks](https://github.com/shini4i/argo-watcher/pull/674) · `shini4i/argo-watcher` · 2026-12-22
-- [fix(server): report unknown state truthfully](https://github.com/shini4i/argo-watcher/pull/673) · `shini4i/argo-watcher` · 2026-12-22
 
 ### 🐛 Recent Issues
 
