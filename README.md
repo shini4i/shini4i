@@ -40,11 +40,11 @@ Infrastructure & automation engineer, more than a decade in. Mostly Kubernetes p
 <!-- ACTIVITY:START -->
 ### 🔀 Recent Pull Requests
 
+- [fix: report failures in full and keep edits, settings and stats](https://github.com/shini4i/openfortivpn-gui/pull/52) · `shini4i/openfortivpn-gui` · 2026-12-28
+- [feat: show and purge the repository cache of every replica](https://github.com/shini4i/argo-watcher/pull/676) · `shini4i/argo-watcher` · 2026-12-28
+- [fix(ui): name the connected profile in the status, quiet the layout](https://github.com/shini4i/openfortivpn-gui/pull/51) · `shini4i/openfortivpn-gui` · 2026-12-28
 - [bump openfortivpn-gui version to 0.5.1](https://github.com/shini4i/nixpkgs/pull/54) · `shini4i/nixpkgs` · 2026-12-27
 - [fix(vpn): match credential limits to what openfortivpn reads](https://github.com/shini4i/openfortivpn-gui/pull/50) · `shini4i/openfortivpn-gui` · 2026-12-27
-- [fix(ui): reject passwords openfortivpn cannot read in the dialog](https://github.com/shini4i/openfortivpn-gui/pull/49) · `shini4i/openfortivpn-gui` · 2026-12-27
-- [fix: keep the helper across upgrades and bound stdin credentials](https://github.com/shini4i/openfortivpn-gui/pull/48) · `shini4i/openfortivpn-gui` · 2026-12-27
-- [fix(deps): bump go toolchain to 1.27.5 and update flake](https://github.com/shini4i/openfortivpn-gui/pull/46) · `shini4i/openfortivpn-gui` · 2026-12-23
 
 ### 🐛 Recent Issues
 
