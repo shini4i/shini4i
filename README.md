@@ -40,11 +40,11 @@ Infrastructure & automation engineer, more than a decade in. Mostly Kubernetes p
 <!-- ACTIVITY:START -->
 ### 🔀 Recent Pull Requests
 
+- [fix(web): keep the overview current and honest](https://github.com/shini4i/argo-watcher/pull/680) · `shini4i/argo-watcher` · 2026-12-30
+- [fix: name the database when an outage refuses a deployment](https://github.com/shini4i/argo-watcher/pull/679) · `shini4i/argo-watcher` · 2026-12-30
+- [fix: keep redeploy settings, show aborted tasks as failed](https://github.com/shini4i/argo-watcher/pull/678) · `shini4i/argo-watcher` · 2026-12-30
+- [fix: survive short Argo CD and Postgres outages](https://github.com/shini4i/argo-watcher/pull/677) · `shini4i/argo-watcher` · 2026-12-30
 - [fix: report failures in full and keep edits, settings and stats](https://github.com/shini4i/openfortivpn-gui/pull/52) · `shini4i/openfortivpn-gui` · 2026-12-28
-- [feat: show and purge the repository cache of every replica](https://github.com/shini4i/argo-watcher/pull/676) · `shini4i/argo-watcher` · 2026-12-28
-- [fix(ui): name the connected profile in the status, quiet the layout](https://github.com/shini4i/openfortivpn-gui/pull/51) · `shini4i/openfortivpn-gui` · 2026-12-28
-- [bump openfortivpn-gui version to 0.5.1](https://github.com/shini4i/nixpkgs/pull/54) · `shini4i/nixpkgs` · 2026-12-27
-- [fix(vpn): match credential limits to what openfortivpn reads](https://github.com/shini4i/openfortivpn-gui/pull/50) · `shini4i/openfortivpn-gui` · 2026-12-27
 
 ### 🐛 Recent Issues
 
