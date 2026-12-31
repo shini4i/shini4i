@@ -40,11 +40,11 @@ Infrastructure & automation engineer, more than a decade in. Mostly Kubernetes p
 <!-- ACTIVITY:START -->
 ### 🔀 Recent Pull Requests
 
+- [feat: stop contacting third parties from the UI, docs and tooling](https://github.com/shini4i/argo-watcher/pull/681) · `shini4i/argo-watcher` · 2026-12-30
 - [fix(web): keep the overview current and honest](https://github.com/shini4i/argo-watcher/pull/680) · `shini4i/argo-watcher` · 2026-12-30
 - [fix: name the database when an outage refuses a deployment](https://github.com/shini4i/argo-watcher/pull/679) · `shini4i/argo-watcher` · 2026-12-30
 - [fix: keep redeploy settings, show aborted tasks as failed](https://github.com/shini4i/argo-watcher/pull/678) · `shini4i/argo-watcher` · 2026-12-30
 - [fix: survive short Argo CD and Postgres outages](https://github.com/shini4i/argo-watcher/pull/677) · `shini4i/argo-watcher` · 2026-12-30
-- [fix: report failures in full and keep edits, settings and stats](https://github.com/shini4i/openfortivpn-gui/pull/52) · `shini4i/openfortivpn-gui` · 2026-12-28
 
 ### 🐛 Recent Issues
 
